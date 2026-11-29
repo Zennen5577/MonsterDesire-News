@@ -21,22 +21,25 @@ image: image2.jpg
 - Reptile Girls are now available
 - Ghost Girls are now available
 - New side quest: solve the mystery of the crashed helicopter and the bird
-- The Gentleman Rabbit can now be found and chased
-- Butterflies and dragonflies fill the world
-- Crows now live in some areas
-
-=== 3 ===
-# Bottom card, second row (Patreon)
-subtitle: NEW UPDATE 0.3.1
-title: BIG GAMEPLAY CHANGES!
-image: image3.jpg
----
-- New main quest system with clearer guidance
-- Monsters now live in their own territories
 - New special arrows for each monster group
 - New Training section at base
 - New Patreon setting: change the rarity of all creatures on the map
-- New Patreon setting: turn off all special arrows
+- Monsters now live in their own territories
+
+=== 3 ===
+# Bottom card, second row (Patreon)
+subtitle: Card Pack Opening and much more
+title: VERSION 0.4 FOR PATREON ONLY!
+image: image3.jpg
+---
+<b>Version 0.4 is here, packed with new features for our supporters!</b>
+- New Card Shop with card pack opening
+- New NPC Echo with her own quest and rewards
+- New NPC Hornet with a brand new quest
+- New Minotaur Statue boss fight
+- Boss fight can be replayed in the Training Arena
+- Minimap now shows shop locations once unlocked
+- Mythic supporters requested artworks added
 
 === perks ===
 title: PATREON PERKS
