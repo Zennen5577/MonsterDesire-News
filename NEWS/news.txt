@@ -32,12 +32,11 @@ subtitle: Card Pack Opening and much more
 title: VERSION 0.4 FOR PATREON ONLY!
 image: image3.jpg
 ---
-<b>Version 0.4 is here, packed with new features for our supporters!</b>
+<b>Version 0.4 is here, packed with new features!</b>
 - New Card Shop with card pack opening
 - New NPC Echo with her own quest and rewards
 - New NPC Hornet with a brand new quest
 - New Minotaur Statue boss fight
-- Boss fight can be replayed in the Training Arena
 - Minimap now shows shop locations once unlocked
 - Mythic supporters requested artworks added
 
