@@ -3,42 +3,44 @@ patreon: https://www.patreon.com/cw/multihawk
 
 === 1 ===
 # Top card (free version, itch.io)
-subtitle: FREE UPDATE
-title: VERSION 0.2 IS HERE
+subtitle: FREE UPDATE + CHRISTMAS EVENT
+title: VERSION 0.3 IS HERE
 image: image1.jpg
 ---
-- The Goblin Sisters side quest is now available
-- The Ancient Vampire side quest is now available
-- The talking, slightly crazy Oracle Mushroom is now available
+<b>❄️ Winter Desire Event (Dec 10 – Jan 7)</b>
+- Follow the magic pawprints, find the Christmas monster and unlock exclusive artworks
+- Free Christmas Hat, a snowy island and holiday music
+<b>Version 0.3</b>
+- New creatures: Reptile Girls and Ghost Girls
+- New side quest: the crashed helicopter mystery
+- New special arrows and a Training section at base
 
 === 2 ===
 # Bottom card, first row (Patreon)
-subtitle: PATREON EXCLUSIVE
-title: VERSION 0.3 FOR PATREON ONLY!
-image: image2.jpg
----
-<b>Two New Creature Types!</b>
-- Reptile Girls are now available
-- Ghost Girls are now available
-- New side quest: solve the mystery of the crashed helicopter and the bird
-- New special arrows for each monster group
-- New Training section at base
-- New Patreon setting: change the rarity of all creatures on the map
-- Monsters now live in their own territories
-
-=== 3 ===
-# Bottom card, second row (Patreon)
 subtitle: Card Pack Opening and much more
 title: VERSION 0.4 FOR PATREON ONLY!
-image: image3.jpg
+image: image2.jpg
 ---
-<b>Version 0.4 is here, packed with new features!</b>
+<b>Version 0.4 is packed with new features!</b>
 - New Card Shop with card pack opening
 - New NPC Echo with her own quest and rewards
 - New NPC Hornet with a brand new quest
 - New Minotaur Statue boss fight
 - Minimap now shows shop locations once unlocked
 - Mythic supporters requested artworks added
+
+=== 3 ===
+# Bottom card, second row (Patreon)
+subtitle: Born To Fly
+title: VERSION 0.5 FOR PATREON ONLY!
+image: image3.jpg
+---
+<b>Our biggest update yet!</b>
+- Fly and land almost anywhere on the island
+- New places reachable only by air
+- New sky creatures: Harpies and Dragons
+- New card packs, arrows and the Sky Trap item
+- Fast travel with flying
 
 === perks ===
 title: PATREON PERKS
